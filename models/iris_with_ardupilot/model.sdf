@@ -6,13 +6,13 @@
     </include>
 
     <include>
-      <uri>model://gimbal_small_2d</uri>
-      <pose>0 -0.01 0.070 1.57 0 1.57</pose>
+      <uri>model://depth_camera</uri>
+      <pose>0.09 0 0.22 0 0 0</pose>
     </include>
 
-    <joint name="iris_gimbal_mount" type="revolute">
+    <joint name="depth_camera_joint" type="revolute">
       <parent>iris::base_link</parent>
-      <child>gimbal_small_2d::base_link</child>
+      <child>depth_camera::link</child>
       <axis>
         <limit>
           <lower>0</lower>

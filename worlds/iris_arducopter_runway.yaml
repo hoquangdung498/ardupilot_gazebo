@@ -1,0 +1,55 @@
+ - type: "cube"
+   name: "obstacle_wall"
+   frame_id: "local_origin"
+   mesh_resource: ""
+   position: [20.0, 3.0, 2.0]
+   orientation: [0.0, 0.0, 0.0, 1.0]
+   scale: [1.0, 2.0, 15.0]
+
+ - type: "cylinder"
+   name: "obstacle_tree"
+   frame_id: "local_origin"
+   mesh_resource: ""
+   position: [10.0, 2.0, 2.5]
+   orientation: [0.0, 0.0, 0.0, 1.0]
+   scale: [1.0, 1.0, 10.0]
+
+ - type: "cylinder"
+   name: "tree_1"
+   frame_id: "local_origin"
+   mesh_resource: ""
+   position: [15.0, -5.0, 0.0]
+   orientation: [0.0, 0.0, 0.0, 1.0]
+   scale: [1.0, 1.0, 10.0]
+
+ - type: "cylinder"
+   name: "tree_2"
+   frame_id: "local_origin"
+   mesh_resource: ""
+   position: [18.0, 5.0, 0.0]
+   orientation: [0.0, 0.0, 0.0, 1.0]
+   scale: [1.0, 1.0, 10.0]
+
+ - type: "cylinder"
+   name: "tree_3"
+   frame_id: "local_origin"
+   mesh_resource: ""
+   position: [12.0, -8.0, 0.0]
+   orientation: [0.0, 0.0, 0.0, 1.0]
+   scale: [1.0, 1.0, 10.0]
+
+ - type: "cylinder"
+   name: "tree_4"
+   frame_id: "local_origin"
+   mesh_resource: ""
+   position: [25.0, 0.0, 0.0]
+   orientation: [0.0, 0.0, 0.0, 1.0]
+   scale: [1.0, 1.0, 10.0]
+
+ - type: "cylinder"
+   name: "tree_5"
+   frame_id: "local_origin"
+   mesh_resource: ""
+   position: [22.0, -10.0, 0.0]
+   orientation: [0.0, 0.0, 0.0, 1.0]
+   scale: [1.0, 1.0, 10.0]
